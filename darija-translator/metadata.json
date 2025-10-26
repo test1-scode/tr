@@ -1,0 +1,5 @@
+{
+  "name": "Darija Translator",
+  "description": "A web application to translate text between English, French, and Moroccan Darija using the Gemini API. It provides a clean and responsive interface for seamless translations.",
+  "requestFramePermissions": []
+}
